@@ -1,0 +1,12 @@
+.env
+backend/.env
+
+__pycache__/
+*.pyc
+
+venv/
+.env.*
+
+backend/logs/
+backend/database/chroma_db/
+*.sqlite3
